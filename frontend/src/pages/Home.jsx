@@ -2,8 +2,10 @@ import { useEffect, useState, useRef } from "react";
 import { searchMovies, getPopularMovies } from "../services/api";
 import MovieCard from "../components/Moviecard";
 import "../css/Home.css";
+import Chat from "../components/chatbox"
 
-function Home() {
+
+function Home({ isChatOpen }) {
     const [searchQuery, setSearchQuery] = useState('');
     const [homeMovies, setHomeMovies] = useState([]);
     const [searchedMovies, setSearchedMovies] = useState([]);
@@ -47,7 +49,7 @@ function Home() {
 
             if (action.type === "search_movie") {
                 // setSearchQuery(action.query);
-                
+
                 typeAndSearch(action.query);
             }
         };
@@ -101,6 +103,10 @@ function Home() {
 
     return (
         <div className="home">
+            <div className={`chat-drawer ${isChatOpen ? "open" : ""}`}>
+                <Chat />
+            </div>
+
             <form onSubmit={(e) => {
                 e.preventDefault();
                 handleSearch(searchQuery);
@@ -134,6 +140,7 @@ function Home() {
                     ))}
                 </div>
             )}
+
         </div>
     );
 }

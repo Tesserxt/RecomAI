@@ -28,6 +28,12 @@
   background-color: rgba(255, 255, 255, 0.1);
 }
 
+.ai-btn{
+  color: rgb(22, 184, 4);
+  font-size: 26px;
+  padding: 5px 20px;
+}
+
 @media (max-width: 768px) {
   .navbar {
     padding: 1rem;

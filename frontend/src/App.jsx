@@ -8,17 +8,21 @@ import MovieInfo from "./pages/movie-info"
 import NavBar from "./components/NavBar";
 import { MovieProvider } from "./context/MovieContext";
 
+import { useState } from "react";
+
 
 function App() {
+
+  const [isChatOpen , setIsChatOpen] = useState(false);
 
   return (
 
     <MovieProvider>
-      <NavBar />
+      <NavBar setIsChatOpen={setIsChatOpen} />
 
       <main className="main-content">
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/" element={<Home isChatOpen={isChatOpen} />} />
           <Route path="/favorites" element={<Favorites />} />
           <Route path="/movie-info/:movieId" element={<MovieInfo />} />
         </Routes>

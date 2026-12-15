@@ -81,8 +81,39 @@
     margin: 0 auto;
 }
 
+
+.chat-drawer {
+    border-radius: 10px;
+
+    position: fixed;
+    right: 0;
+
+    width: 400px;
+    height: calc(100vh - 60px);
+
+    background-color: #49a7a2;
+
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+
+    z-index: 1000;
+}
+
+.chat-drawer.open {
+    transform: translateX(0);
+}
+
+
+
+
 /* Mobile */
 @media (max-width: 600px) {
+
+    .chat-drawer{
+        width: 90vw;
+    }
+
+
     .home {
         padding: 20px;
     }
