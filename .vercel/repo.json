@@ -1,0 +1,11 @@
+{
+  "remoteName": "origin",
+  "projects": [
+    {
+      "id": "prj_ErSdw4t8byXFdGsfnaA6uKbVwUrK",
+      "name": "recom-ai",
+      "directory": "frontend",
+      "orgId": "team_gLBSMkJLEuRREZ52UBBcFggq"
+    }
+  ]
+}
